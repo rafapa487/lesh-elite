@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T17:42:32.650Z",
+  "updatedAt": "2026-11-29T23:05:08.087Z",
   "version": 2,
   "modelConfig": {
     "recentFormWeights": [
@@ -14,39 +14,39 @@
   },
   "training": {
     "strategy": "post-match shrinkage calibration",
-    "completedMatches": 473,
+    "completedMatches": 488,
     "marketSamples": {
       "corners": 0,
-      "bookings": 473
+      "bookings": 488
     },
     "calibration": {
-      "homeGoals": 1.037026104425274,
-      "awayGoals": 1.0755944566938855,
+      "homeGoals": 1.0471469217848033,
+      "awayGoals": 1.074512765312216,
       "corners": 1,
-      "bookings": 0.9860204827715595
+      "bookings": 0.9839404566871337
     },
-    "lastTrainedAt": "2026-11-29T17:42:32.647Z"
+    "lastTrainedAt": "2026-11-29T23:05:08.084Z"
   },
   "evaluation": {
     "outcome": {
-      "samples": 473,
-      "correct": 236,
-      "accuracy": 0.4989429175475687
+      "samples": 488,
+      "correct": 241,
+      "accuracy": 0.49385245901639346
     },
     "goals": {
-      "samples": 473,
-      "correct": 248,
-      "accuracy": 0.5243128964059197
+      "samples": 488,
+      "correct": 258,
+      "accuracy": 0.5286885245901639
     },
     "btts": {
-      "samples": 473,
-      "correct": 231,
-      "accuracy": 0.4883720930232558
+      "samples": 488,
+      "correct": 238,
+      "accuracy": 0.48770491803278687
     },
     "correctScore": {
-      "samples": 473,
-      "correct": 39,
-      "accuracy": 0.0824524312896406
+      "samples": 488,
+      "correct": 40,
+      "accuracy": 0.08196721311475409
     },
     "corners": {
       "samples": 0,
@@ -54,9 +54,9 @@
       "accuracy": null
     },
     "bookings": {
-      "samples": 1419,
-      "correct": 905,
-      "accuracy": 0.6377730796335448
+      "samples": 1464,
+      "correct": 937,
+      "accuracy": 0.6400273224043715
     }
   },
   "predictions": [
@@ -1068,7 +1068,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-11-28T01:54:20.615Z",
-      "status": "pending"
+      "status": "incorrect",
+      "outcomeCorrect": false,
+      "goalsCorrect": false,
+      "bttsCorrect": false,
+      "finalScore": "2-0",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-11-29T23:05:02.300Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:02.301Z",
+      "actualCorners": null,
+      "actualBookings": 3,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.6597530837015776,
+          "correct": false
+        },
+        {
+          "line": 4.5,
+          "over": false,
+          "probability": 0.5297952920460919,
+          "correct": true
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.70085017054725,
+          "correct": true
+        }
+      ],
+      "marketGradedAt": "2026-11-29T23:05:02.573Z"
     },
     {
       "sourceId": "esp.2:401883106",
@@ -1140,7 +1170,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-11-28T01:54:20.614Z",
-      "status": "pending"
+      "status": "correct",
+      "outcomeCorrect": true,
+      "goalsCorrect": false,
+      "bttsCorrect": false,
+      "finalScore": "1-0",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-11-29T23:05:02.300Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:02.573Z",
+      "actualCorners": null,
+      "actualBookings": 5,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.6923307996362815,
+          "correct": true
+        },
+        {
+          "line": 4.5,
+          "over": true,
+          "probability": 0.5077613309011744,
+          "correct": true
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.6662075356987791,
+          "correct": true
+        }
+      ],
+      "marketGradedAt": "2026-11-29T23:05:02.655Z"
     },
     {
       "sourceId": "esp.1:401882788",
@@ -1212,7 +1272,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-11-28T01:54:20.614Z",
-      "status": "pending"
+      "status": "incorrect",
+      "outcomeCorrect": false,
+      "goalsCorrect": true,
+      "bttsCorrect": true,
+      "finalScore": "2-4",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-11-29T23:05:02.300Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:02.655Z",
+      "actualCorners": null,
+      "actualBookings": 5,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.677483491958438,
+          "correct": true
+        },
+        {
+          "line": 4.5,
+          "over": false,
+          "probability": 0.5095579423611085,
+          "correct": false
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.6823703151105379,
+          "correct": true
+        }
+      ],
+      "marketGradedAt": "2026-11-29T23:05:02.727Z"
     },
     {
       "sourceId": "fra.1:401876389",
@@ -1284,7 +1374,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-11-28T01:54:20.615Z",
-      "status": "pending"
+      "status": "incorrect",
+      "outcomeCorrect": false,
+      "goalsCorrect": true,
+      "bttsCorrect": true,
+      "finalScore": "1-3",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-11-29T23:05:02.300Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:02.727Z",
+      "actualCorners": null,
+      "actualBookings": 4,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.6693421120980005,
+          "correct": true
+        },
+        {
+          "line": 4.5,
+          "over": false,
+          "probability": 0.5189096173730365,
+          "correct": true
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.6909639131846841,
+          "correct": true
+        }
+      ],
+      "marketGradedAt": "2026-11-29T23:05:02.766Z"
     },
     {
       "sourceId": "ita.1:401874994",
@@ -1356,7 +1476,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-11-28T01:54:20.614Z",
-      "status": "pending"
+      "status": "incorrect",
+      "outcomeCorrect": false,
+      "goalsCorrect": true,
+      "bttsCorrect": false,
+      "finalScore": "3-0",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-11-29T23:05:02.300Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:02.766Z",
+      "actualCorners": null,
+      "actualBookings": 3,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.6036828742628125,
+          "correct": false
+        },
+        {
+          "line": 4.5,
+          "over": false,
+          "probability": 0.5907859018649675,
+          "correct": true
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.7539478755364146,
+          "correct": true
+        }
+      ],
+      "marketGradedAt": "2026-11-29T23:05:02.931Z"
     },
     {
       "sourceId": "bra.1:401841332",
@@ -1428,7 +1578,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-11-28T01:54:20.615Z",
-      "status": "pending"
+      "status": "incorrect",
+      "outcomeCorrect": false,
+      "goalsCorrect": true,
+      "bttsCorrect": true,
+      "finalScore": "2-3",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-11-29T23:05:02.300Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:02.932Z",
+      "actualCorners": null,
+      "actualBookings": 5,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.6422543955359921,
+          "correct": true
+        },
+        {
+          "line": 4.5,
+          "over": false,
+          "probability": 0.5493093434280656,
+          "correct": false
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.7182601576312216,
+          "correct": true
+        }
+      ],
+      "marketGradedAt": "2026-11-29T23:05:03.219Z"
     },
     {
       "sourceId": "bra.1:401841333",
@@ -1500,7 +1680,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-11-28T01:54:20.615Z",
-      "status": "pending"
+      "status": "incorrect",
+      "outcomeCorrect": false,
+      "goalsCorrect": true,
+      "bttsCorrect": true,
+      "finalScore": "2-2",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-11-29T23:05:02.300Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:03.219Z",
+      "actualCorners": null,
+      "actualBookings": 4,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.6569570989975351,
+          "correct": true
+        },
+        {
+          "line": 4.5,
+          "over": false,
+          "probability": 0.5329434765336704,
+          "correct": true
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.7036859734082059,
+          "correct": true
+        }
+      ],
+      "marketGradedAt": "2026-11-29T23:05:03.375Z"
     },
     {
       "sourceId": "por.1:401885390",
@@ -1572,7 +1782,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-11-28T01:54:20.615Z",
-      "status": "pending"
+      "status": "correct",
+      "outcomeCorrect": true,
+      "goalsCorrect": true,
+      "bttsCorrect": true,
+      "finalScore": "4-1",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-11-29T23:05:02.300Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:03.375Z",
+      "actualCorners": null,
+      "actualBookings": 4,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.6366165163173002,
+          "correct": true
+        },
+        {
+          "line": 4.5,
+          "over": false,
+          "probability": 0.5555020087197844,
+          "correct": true
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.7237018174362722,
+          "correct": true
+        }
+      ],
+      "marketGradedAt": "2026-11-29T23:05:03.483Z"
     },
     {
       "sourceId": "esp.2:401883105",
@@ -1790,7 +2030,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-11-29T00:29:45.656Z",
-      "status": "pending"
+      "status": "incorrect",
+      "outcomeCorrect": false,
+      "goalsCorrect": false,
+      "bttsCorrect": false,
+      "finalScore": "1-3",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-11-29T23:05:02.300Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:03.483Z",
+      "actualCorners": null,
+      "actualBookings": 7,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.8031123367192297,
+          "correct": true
+        },
+        {
+          "line": 4.5,
+          "over": true,
+          "probability": 0.6491235614820821,
+          "correct": true
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.5215845465555602,
+          "correct": false
+        }
+      ],
+      "marketGradedAt": "2026-11-29T23:05:03.518Z"
     },
     {
       "sourceId": "esp.1:401882795",
@@ -1862,7 +2132,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-11-28T01:54:20.614Z",
-      "status": "pending"
+      "status": "correct",
+      "outcomeCorrect": true,
+      "goalsCorrect": true,
+      "bttsCorrect": true,
+      "finalScore": "1-2",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-11-29T23:05:02.301Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:03.518Z",
+      "actualCorners": null,
+      "actualBookings": 7,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.6620196987634209,
+          "correct": true
+        },
+        {
+          "line": 4.5,
+          "over": false,
+          "probability": 0.5272346266238691,
+          "correct": false
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.6985358782244397,
+          "correct": false
+        }
+      ],
+      "marketGradedAt": "2026-11-29T23:05:03.595Z"
     },
     {
       "sourceId": "ita.1:401874769",
@@ -1934,7 +2234,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-11-28T01:54:20.614Z",
-      "status": "pending"
+      "status": "correct",
+      "outcomeCorrect": true,
+      "goalsCorrect": true,
+      "bttsCorrect": false,
+      "finalScore": "4-0",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-11-29T23:05:02.301Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:03.595Z",
+      "actualCorners": null,
+      "actualBookings": 3,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.6279485178009263,
+          "correct": false
+        },
+        {
+          "line": 4.5,
+          "over": false,
+          "probability": 0.564934826248625,
+          "correct": true
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.7319140002960232,
+          "correct": true
+        }
+      ],
+      "marketGradedAt": "2026-11-29T23:05:03.618Z"
     },
     {
       "sourceId": "eng.1:401878753",
@@ -2006,7 +2336,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-11-28T01:54:20.613Z",
-      "status": "pending"
+      "status": "incorrect",
+      "outcomeCorrect": false,
+      "goalsCorrect": true,
+      "bttsCorrect": true,
+      "finalScore": "2-2",
+      "correctScoreCorrect": true,
+      "gradedAt": "2026-11-29T23:05:02.301Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:03.618Z",
+      "actualCorners": null,
+      "actualBookings": 8,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.6482928188990207,
+          "correct": true
+        },
+        {
+          "line": 4.5,
+          "over": false,
+          "probability": 0.5426259845443074,
+          "correct": false
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.7123423853638918,
+          "correct": false
+        }
+      ],
+      "marketGradedAt": "2026-11-29T23:05:03.645Z"
     },
     {
       "sourceId": "fra.1:401876386",
@@ -2224,7 +2584,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-11-29T00:29:45.657Z",
-      "status": "pending"
+      "status": "incorrect",
+      "outcomeCorrect": false,
+      "goalsCorrect": false,
+      "bttsCorrect": false,
+      "finalScore": "3-2",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-11-29T23:05:02.301Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:03.645Z",
+      "actualCorners": null,
+      "actualBookings": 4,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.6106363219366857,
+          "correct": true
+        },
+        {
+          "line": 4.5,
+          "over": false,
+          "probability": 0.5834606427657573,
+          "correct": true
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.7477742728739405,
+          "correct": true
+        }
+      ],
+      "marketGradedAt": "2026-11-29T23:05:03.731Z"
     },
     {
       "sourceId": "rsa.1:401902001",
@@ -2296,7 +2686,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-11-28T01:54:20.615Z",
-      "status": "pending"
+      "status": "incorrect",
+      "outcomeCorrect": false,
+      "goalsCorrect": false,
+      "bttsCorrect": false,
+      "finalScore": "0-0",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-11-29T23:05:02.301Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:03.731Z",
+      "actualCorners": null,
+      "actualBookings": 0,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.691435741507293,
+          "correct": false
+        },
+        {
+          "line": 4.5,
+          "over": true,
+          "probability": 0.5067074057521778,
+          "correct": false
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.667200327849051,
+          "correct": true
+        }
+      ],
+      "marketGradedAt": "2026-11-29T23:05:03.814Z"
     },
     {
       "sourceId": "tur.1:401888238",
@@ -2368,7 +2788,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-11-28T01:54:20.615Z",
-      "status": "pending"
+      "status": "correct",
+      "outcomeCorrect": true,
+      "goalsCorrect": true,
+      "bttsCorrect": false,
+      "finalScore": "3-0",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-11-29T23:05:02.301Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:03.814Z",
+      "actualCorners": null,
+      "actualBookings": 1,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.6855689318608824,
+          "correct": false
+        },
+        {
+          "line": 4.5,
+          "over": false,
+          "probability": 0.5001692549488912,
+          "correct": true
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.6736486310741195,
+          "correct": true
+        }
+      ],
+      "marketGradedAt": "2026-11-29T23:05:03.862Z"
     },
     {
       "sourceId": "ned.1:401875532",
@@ -6253,7 +6703,7 @@
       "finalScore": "1-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-29T08:31:42.186Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.186Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:03.863Z",
       "actualCorners": null,
       "actualBookings": 2,
       "bookingResults": [
@@ -6276,7 +6726,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.248Z"
+      "marketGradedAt": "2026-11-29T23:05:03.957Z"
     },
     {
       "sourceId": "jpn.1:401877540",
@@ -6355,7 +6805,7 @@
       "finalScore": "1-2",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-29T08:31:42.186Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.248Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:03.957Z",
       "actualCorners": null,
       "actualBookings": 0,
       "bookingResults": [
@@ -6378,7 +6828,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.263Z"
+      "marketGradedAt": "2026-11-29T23:05:04.014Z"
     },
     {
       "sourceId": "jpn.1:401877523",
@@ -6457,7 +6907,7 @@
       "finalScore": "1-1",
       "correctScoreCorrect": true,
       "gradedAt": "2026-11-29T08:31:42.186Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.263Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:04.014Z",
       "actualCorners": null,
       "actualBookings": 3,
       "bookingResults": [
@@ -6480,7 +6930,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.288Z"
+      "marketGradedAt": "2026-11-29T23:05:04.128Z"
     },
     {
       "sourceId": "jpn.1:401877541",
@@ -6559,7 +7009,7 @@
       "finalScore": "1-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-29T08:31:42.186Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.288Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:04.128Z",
       "actualCorners": null,
       "actualBookings": 1,
       "bookingResults": [
@@ -6582,7 +7032,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.307Z"
+      "marketGradedAt": "2026-11-29T23:05:04.253Z"
     },
     {
       "sourceId": "mex.1:401931996",
@@ -7215,7 +7665,7 @@
       "finalScore": "1-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-29T08:39:41.016Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:39:41.335Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:04.253Z",
       "actualCorners": null,
       "actualBookings": 2,
       "bookingResults": [
@@ -7238,7 +7688,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:39:41.405Z"
+      "marketGradedAt": "2026-11-29T23:05:04.299Z"
     },
     {
       "sourceId": "arg.1:401936353",
@@ -7317,7 +7767,7 @@
       "finalScore": "1-1",
       "correctScoreCorrect": true,
       "gradedAt": "2026-11-29T08:39:41.016Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:39:41.405Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:04.299Z",
       "actualCorners": null,
       "actualBookings": 4,
       "bookingResults": [
@@ -7340,7 +7790,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:39:41.447Z"
+      "marketGradedAt": "2026-11-29T23:05:04.364Z"
     },
     {
       "sourceId": "usa.1:401933723",
@@ -8935,7 +9385,7 @@
       "finalScore": "3-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T19:57:15.304Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.307Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:04.364Z",
       "actualCorners": null,
       "actualBookings": 1,
       "bookingResults": [
@@ -8958,7 +9408,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.330Z"
+      "marketGradedAt": "2026-11-29T23:05:04.435Z"
     },
     {
       "sourceId": "ned.1:401875531",
@@ -9037,7 +9487,7 @@
       "finalScore": "4-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T19:57:15.304Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.330Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:04.435Z",
       "actualCorners": null,
       "actualBookings": 0,
       "bookingResults": [
@@ -9060,7 +9510,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.365Z"
+      "marketGradedAt": "2026-11-29T23:05:04.549Z"
     },
     {
       "sourceId": "ger.1:401884726",
@@ -9285,7 +9735,7 @@
       "finalScore": "2-2",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T19:57:15.304Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.365Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:04.549Z",
       "actualCorners": null,
       "actualBookings": 5,
       "bookingResults": [
@@ -9308,7 +9758,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.396Z"
+      "marketGradedAt": "2026-11-29T23:05:04.692Z"
     },
     {
       "sourceId": "esp.2:401883104",
@@ -9533,7 +9983,7 @@
       "finalScore": "3-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T19:57:15.304Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.396Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:04.693Z",
       "actualCorners": null,
       "actualBookings": 5,
       "bookingResults": [
@@ -9556,7 +10006,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.424Z"
+      "marketGradedAt": "2026-11-29T23:05:04.748Z"
     },
     {
       "sourceId": "esp.1:401882793",
@@ -9781,7 +10231,7 @@
       "finalScore": "2-3",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T19:57:15.304Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.424Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:04.748Z",
       "actualCorners": null,
       "actualBookings": 6,
       "bookingResults": [
@@ -9804,7 +10254,7 @@
           "correct": false
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.448Z"
+      "marketGradedAt": "2026-11-29T23:05:04.799Z"
     },
     {
       "sourceId": "ksa.1:401900876",
@@ -9883,7 +10333,7 @@
       "finalScore": "3-1",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T19:57:15.304Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.448Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:04.799Z",
       "actualCorners": null,
       "actualBookings": 4,
       "bookingResults": [
@@ -9906,7 +10356,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.467Z"
+      "marketGradedAt": "2026-11-29T23:05:04.853Z"
     },
     {
       "sourceId": "usa.1:401933737",
@@ -9985,7 +10435,7 @@
       "finalScore": "2-1",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T19:57:15.304Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.467Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:04.853Z",
       "actualCorners": null,
       "actualBookings": 4,
       "bookingResults": [
@@ -10008,7 +10458,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.490Z"
+      "marketGradedAt": "2026-11-29T23:05:04.884Z"
     },
     {
       "sourceId": "eng.1:401878752",
@@ -10087,7 +10537,7 @@
       "finalScore": "2-2",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T19:57:15.304Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.490Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:04.884Z",
       "actualCorners": null,
       "actualBookings": 7,
       "bookingResults": [
@@ -10110,7 +10560,7 @@
           "correct": false
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.516Z"
+      "marketGradedAt": "2026-11-29T23:05:04.915Z"
     },
     {
       "sourceId": "ita.1:401874826",
@@ -10189,7 +10639,7 @@
       "finalScore": "1-2",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T19:57:15.304Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.516Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:04.915Z",
       "actualCorners": null,
       "actualBookings": 1,
       "bookingResults": [
@@ -10212,7 +10662,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.610Z"
+      "marketGradedAt": "2026-11-29T23:05:04.980Z"
     },
     {
       "sourceId": "fra.1:401876394",
@@ -10437,7 +10887,7 @@
       "finalScore": "2-5",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.610Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:04.980Z",
       "actualCorners": null,
       "actualBookings": 2,
       "bookingResults": [
@@ -10460,7 +10910,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.634Z"
+      "marketGradedAt": "2026-11-29T23:05:05.053Z"
     },
     {
       "sourceId": "tur.1:401888368",
@@ -10685,7 +11135,7 @@
       "finalScore": "1-2",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.634Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:05.053Z",
       "actualCorners": null,
       "actualBookings": 3,
       "bookingResults": [
@@ -10708,7 +11158,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.655Z"
+      "marketGradedAt": "2026-11-29T23:05:05.107Z"
     },
     {
       "sourceId": "rsa.1:401902003",
@@ -10787,7 +11237,7 @@
       "finalScore": "1-5",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.655Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:05.107Z",
       "actualCorners": null,
       "actualBookings": 2,
       "bookingResults": [
@@ -10810,7 +11260,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.675Z"
+      "marketGradedAt": "2026-11-29T23:05:05.213Z"
     },
     {
       "sourceId": "por.1:401885388",
@@ -10889,7 +11339,7 @@
       "finalScore": "0-2",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.675Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:05.213Z",
       "actualCorners": null,
       "actualBookings": 6,
       "bookingResults": [
@@ -10912,7 +11362,7 @@
           "correct": false
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.703Z"
+      "marketGradedAt": "2026-11-29T23:05:05.273Z"
     },
     {
       "sourceId": "por.1:401885392",
@@ -10991,7 +11441,7 @@
       "finalScore": "0-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.703Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:05.273Z",
       "actualCorners": null,
       "actualBookings": 7,
       "bookingResults": [
@@ -11014,7 +11464,7 @@
           "correct": false
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.725Z"
+      "marketGradedAt": "2026-11-29T23:05:05.343Z"
     },
     {
       "sourceId": "ned.1:401875537",
@@ -11093,7 +11543,7 @@
       "finalScore": "1-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.725Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:05.343Z",
       "actualCorners": null,
       "actualBookings": 1,
       "bookingResults": [
@@ -11116,7 +11566,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.744Z"
+      "marketGradedAt": "2026-11-29T23:05:05.394Z"
     },
     {
       "sourceId": "esp.2:401882296",
@@ -11341,7 +11791,7 @@
       "finalScore": "3-2",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.744Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:05.394Z",
       "actualCorners": null,
       "actualBookings": 6,
       "bookingResults": [
@@ -11364,7 +11814,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.764Z"
+      "marketGradedAt": "2026-11-29T23:05:05.448Z"
     },
     {
       "sourceId": "esp.2:401882297",
@@ -11443,7 +11893,7 @@
       "finalScore": "4-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.764Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:05.448Z",
       "actualCorners": null,
       "actualBookings": 4,
       "bookingResults": [
@@ -11466,7 +11916,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.782Z"
+      "marketGradedAt": "2026-11-29T23:05:05.505Z"
     },
     {
       "sourceId": "esp.1:401882790",
@@ -11545,7 +11995,7 @@
       "finalScore": "3-4",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.782Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:05.505Z",
       "actualCorners": null,
       "actualBookings": 4,
       "bookingResults": [
@@ -11568,7 +12018,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.802Z"
+      "marketGradedAt": "2026-11-29T23:05:05.609Z"
     },
     {
       "sourceId": "sco.1:401878332",
@@ -11793,7 +12243,7 @@
       "finalScore": "2-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.802Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:05.609Z",
       "actualCorners": null,
       "actualBookings": 4,
       "bookingResults": [
@@ -11816,7 +12266,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.822Z"
+      "marketGradedAt": "2026-11-29T23:05:05.724Z"
     },
     {
       "sourceId": "eng.2:401880132",
@@ -12041,7 +12491,7 @@
       "finalScore": "0-1",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.822Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:05.724Z",
       "actualCorners": null,
       "actualBookings": 5,
       "bookingResults": [
@@ -12064,7 +12514,7 @@
           "correct": false
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.841Z"
+      "marketGradedAt": "2026-11-29T23:05:05.798Z"
     },
     {
       "sourceId": "eng.2:401880134",
@@ -12289,7 +12739,7 @@
       "finalScore": "0-0",
       "correctScoreCorrect": true,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.841Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:05.798Z",
       "actualCorners": null,
       "actualBookings": 6,
       "bookingResults": [
@@ -12312,7 +12762,7 @@
           "correct": false
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.859Z"
+      "marketGradedAt": "2026-11-29T23:05:05.900Z"
     },
     {
       "sourceId": "sco.1:401878327",
@@ -12391,7 +12841,7 @@
       "finalScore": "1-4",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.859Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:05.900Z",
       "actualCorners": null,
       "actualBookings": 4,
       "bookingResults": [
@@ -12414,7 +12864,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.884Z"
+      "marketGradedAt": "2026-11-29T23:05:05.955Z"
     },
     {
       "sourceId": "sco.1:401878328",
@@ -12493,7 +12943,7 @@
       "finalScore": "2-1",
       "correctScoreCorrect": true,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.884Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:05.955Z",
       "actualCorners": null,
       "actualBookings": 6,
       "bookingResults": [
@@ -12516,7 +12966,7 @@
           "correct": false
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.903Z"
+      "marketGradedAt": "2026-11-29T23:05:06.033Z"
     },
     {
       "sourceId": "sco.1:401878331",
@@ -12595,7 +13045,7 @@
       "finalScore": "2-7",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.903Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:06.033Z",
       "actualCorners": null,
       "actualBookings": 1,
       "bookingResults": [
@@ -12618,7 +13068,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.927Z"
+      "marketGradedAt": "2026-11-29T23:05:06.106Z"
     },
     {
       "sourceId": "eng.2:401880125",
@@ -12697,7 +13147,7 @@
       "finalScore": "1-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.927Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:06.106Z",
       "actualCorners": null,
       "actualBookings": 3,
       "bookingResults": [
@@ -12720,7 +13170,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.949Z"
+      "marketGradedAt": "2026-11-29T23:05:06.158Z"
     },
     {
       "sourceId": "eng.2:401880126",
@@ -12799,7 +13249,7 @@
       "finalScore": "1-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.949Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:06.158Z",
       "actualCorners": null,
       "actualBookings": 3,
       "bookingResults": [
@@ -12822,7 +13272,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.968Z"
+      "marketGradedAt": "2026-11-29T23:05:06.226Z"
     },
     {
       "sourceId": "eng.2:401880127",
@@ -12901,7 +13351,7 @@
       "finalScore": "1-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.968Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:06.226Z",
       "actualCorners": null,
       "actualBookings": 3,
       "bookingResults": [
@@ -12924,7 +13374,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:42.987Z"
+      "marketGradedAt": "2026-11-29T23:05:06.284Z"
     },
     {
       "sourceId": "eng.2:401880136",
@@ -13003,7 +13453,7 @@
       "finalScore": "2-4",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:42.987Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:06.284Z",
       "actualCorners": null,
       "actualBookings": 3,
       "bookingResults": [
@@ -13026,7 +13476,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.010Z"
+      "marketGradedAt": "2026-11-29T23:05:06.371Z"
     },
     {
       "sourceId": "eng.1:401879226",
@@ -13105,7 +13555,7 @@
       "finalScore": "0-4",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.010Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:06.371Z",
       "actualCorners": null,
       "actualBookings": 4,
       "bookingResults": [
@@ -13128,7 +13578,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.032Z"
+      "marketGradedAt": "2026-11-29T23:05:06.434Z"
     },
     {
       "sourceId": "eng.1:401879227",
@@ -13207,7 +13657,7 @@
       "finalScore": "3-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.032Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:06.434Z",
       "actualCorners": null,
       "actualBookings": 2,
       "bookingResults": [
@@ -13230,7 +13680,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.059Z"
+      "marketGradedAt": "2026-11-29T23:05:06.508Z"
     },
     {
       "sourceId": "ger.1:401884723",
@@ -13455,7 +13905,7 @@
       "finalScore": "2-1",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.059Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:06.508Z",
       "actualCorners": null,
       "actualBookings": 3,
       "bookingResults": [
@@ -13478,7 +13928,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.087Z"
+      "marketGradedAt": "2026-11-29T23:05:06.718Z"
     },
     {
       "sourceId": "ger.1:401884719",
@@ -13557,7 +14007,7 @@
       "finalScore": "8-1",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.087Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:06.718Z",
       "actualCorners": null,
       "actualBookings": 2,
       "bookingResults": [
@@ -13580,7 +14030,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.114Z"
+      "marketGradedAt": "2026-11-29T23:05:06.833Z"
     },
     {
       "sourceId": "ger.1:401884722",
@@ -13659,7 +14109,7 @@
       "finalScore": "0-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.114Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:06.833Z",
       "actualCorners": null,
       "actualBookings": 4,
       "bookingResults": [
@@ -13682,7 +14132,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.134Z"
+      "marketGradedAt": "2026-11-29T23:05:06.903Z"
     },
     {
       "sourceId": "ger.1:401884721",
@@ -13761,7 +14211,7 @@
       "finalScore": "5-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.134Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:06.903Z",
       "actualCorners": null,
       "actualBookings": 2,
       "bookingResults": [
@@ -13784,7 +14234,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.155Z"
+      "marketGradedAt": "2026-11-29T23:05:07.036Z"
     },
     {
       "sourceId": "ksa.1:401900875",
@@ -13863,7 +14313,7 @@
       "finalScore": "1-3",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.155Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:07.036Z",
       "actualCorners": null,
       "actualBookings": 2,
       "bookingResults": [
@@ -13886,7 +14336,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.183Z"
+      "marketGradedAt": "2026-11-29T23:05:07.136Z"
     },
     {
       "sourceId": "ita.1:401875081",
@@ -13965,7 +14415,7 @@
       "finalScore": "3-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.183Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:07.136Z",
       "actualCorners": null,
       "actualBookings": 4,
       "bookingResults": [
@@ -13988,7 +14438,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.231Z"
+      "marketGradedAt": "2026-11-29T23:05:07.423Z"
     },
     {
       "sourceId": "rsa.1:401902006",
@@ -14285,7 +14735,7 @@
       "finalScore": "1-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.231Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:07.423Z",
       "actualCorners": null,
       "actualBookings": 3,
       "bookingResults": [
@@ -14308,7 +14758,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.254Z"
+      "marketGradedAt": "2026-11-29T23:05:07.518Z"
     },
     {
       "sourceId": "tur.1:401888236",
@@ -14533,7 +14983,7 @@
       "finalScore": "3-1",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.254Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:07.518Z",
       "actualCorners": null,
       "actualBookings": 7,
       "bookingResults": [
@@ -14556,7 +15006,7 @@
           "correct": false
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.274Z"
+      "marketGradedAt": "2026-11-29T23:05:07.599Z"
     },
     {
       "sourceId": "esp.2:401883101",
@@ -14635,7 +15085,7 @@
       "finalScore": "4-1",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.274Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:07.599Z",
       "actualCorners": null,
       "actualBookings": 3,
       "bookingResults": [
@@ -14658,7 +15108,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.294Z"
+      "marketGradedAt": "2026-11-29T23:05:07.665Z"
     },
     {
       "sourceId": "esp.1:401882796",
@@ -14737,7 +15187,7 @@
       "finalScore": "0-1",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.294Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:07.665Z",
       "actualCorners": null,
       "actualBookings": 6,
       "bookingResults": [
@@ -14760,7 +15210,7 @@
           "correct": false
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.330Z"
+      "marketGradedAt": "2026-11-29T23:05:07.724Z"
     },
     {
       "sourceId": "eng.2:401880131",
@@ -14985,7 +15435,7 @@
       "finalScore": "1-1",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.330Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:07.724Z",
       "actualCorners": null,
       "actualBookings": 9,
       "bookingResults": [
@@ -15008,7 +15458,7 @@
           "correct": false
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.361Z"
+      "marketGradedAt": "2026-11-29T23:05:07.799Z"
     },
     {
       "sourceId": "eng.2:401880133",
@@ -15233,7 +15683,7 @@
       "finalScore": "0-0",
       "correctScoreCorrect": true,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.361Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:07.799Z",
       "actualCorners": null,
       "actualBookings": 4,
       "bookingResults": [
@@ -15256,7 +15706,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.383Z"
+      "marketGradedAt": "2026-11-29T23:05:07.892Z"
     },
     {
       "sourceId": "eng.2:401880135",
@@ -15335,7 +15785,7 @@
       "finalScore": "1-0",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.383Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:07.892Z",
       "actualCorners": null,
       "actualBookings": 3,
       "bookingResults": [
@@ -15358,7 +15808,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.416Z"
+      "marketGradedAt": "2026-11-29T23:05:08.002Z"
     },
     {
       "sourceId": "ksa.1:401900442",
@@ -15437,7 +15887,7 @@
       "finalScore": "0-1",
       "correctScoreCorrect": false,
       "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T08:31:43.416Z",
+      "marketStatsAttemptedAt": "2026-11-29T23:05:08.002Z",
       "actualCorners": null,
       "actualBookings": 2,
       "bookingResults": [
@@ -15460,7 +15910,7 @@
           "correct": true
         }
       ],
-      "marketGradedAt": "2026-11-29T08:31:43.441Z"
+      "marketGradedAt": "2026-11-29T23:05:08.083Z"
     },
     {
       "sourceId": "aus.1:401892132",
