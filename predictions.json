@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T04:57:49.739Z",
+  "updatedAt": "2026-12-19T07:39:02.736Z",
   "version": 2,
   "modelConfig": {
     "recentFormWeights": [
@@ -14,39 +14,39 @@
   },
   "training": {
     "strategy": "post-match shrinkage calibration",
-    "completedMatches": 459,
+    "completedMatches": 421,
     "marketSamples": {
       "corners": 0,
-      "bookings": 459
+      "bookings": 421
     },
     "calibration": {
-      "homeGoals": 1.1307539295821685,
-      "awayGoals": 1.0859611875394677,
+      "homeGoals": 1.1260943473563294,
+      "awayGoals": 1.0949367171165016,
       "corners": 1,
-      "bookings": 0.9543581621752036
+      "bookings": 0.9432858990916277
     },
     "lastTrainedAt": "2026-12-19T04:57:49.730Z"
   },
   "evaluation": {
     "outcome": {
-      "samples": 419,
-      "correct": 196,
-      "accuracy": 0.4677804295942721
+      "samples": 420,
+      "correct": 197,
+      "accuracy": 0.46904761904761905
     },
     "goals": {
-      "samples": 419,
-      "correct": 229,
-      "accuracy": 0.5465393794749404
+      "samples": 420,
+      "correct": 230,
+      "accuracy": 0.5476190476190477
     },
     "btts": {
-      "samples": 419,
+      "samples": 420,
       "correct": 227,
-      "accuracy": 0.5417661097852029
+      "accuracy": 0.5404761904761904
     },
     "correctScore": {
-      "samples": 419,
+      "samples": 420,
       "correct": 56,
-      "accuracy": 0.13365155131264916
+      "accuracy": 0.13333333333333333
     },
     "corners": {
       "samples": 0,
@@ -54,9 +54,9 @@
       "accuracy": null
     },
     "bookings": {
-      "samples": 1257,
-      "correct": 820,
-      "accuracy": 0.6523468575974543
+      "samples": 1260,
+      "correct": 825,
+      "accuracy": 0.6547619047619048
     }
   },
   "predictions": [
@@ -562,6 +562,78 @@
       ],
       "automatic": true,
       "savedAt": "2026-12-19T04:57:49.735Z",
+      "status": "pending"
+    },
+    {
+      "sourceId": "esp.1:401882761",
+      "provider": "espn",
+      "trackingKey": "Spain|La Liga|Getafe|Levante|2026-12-20",
+      "eventId": "401882761",
+      "eventDate": "2026-12-20T17:30Z",
+      "slug": "esp.1",
+      "country": "Spain",
+      "league": "La Liga",
+      "home": "Getafe",
+      "away": "Levante",
+      "homeId": "2922",
+      "awayId": "1538",
+      "homeForm": "WLWLL",
+      "awayForm": "DLLLD",
+      "h2h": [],
+      "recentLeagueMatches": null,
+      "matchState": "pre",
+      "homeScore": 0,
+      "awayScore": 0,
+      "pick": "A",
+      "pickProbability": 0.42420858800592476,
+      "confidence": 62,
+      "goalsOver25": false,
+      "goalsProbability": 0.48309744046398956,
+      "bttsYes": true,
+      "bttsProbability": 0.5365018491637987,
+      "correctScore": "1-1",
+      "correctScoreProbability": 0.13539163063655246,
+      "expectedHomeGoals": 1.161691812611826,
+      "expectedAwayGoals": 1.4444456354381792,
+      "expectedGoals": 2.6061374480500055,
+      "expectedCorners": 9.678074057682696,
+      "expectedBookings": 4.153432296858105,
+      "cornerPredictions": [
+        {
+          "line": 8.5,
+          "over": true,
+          "probability": 0.6297927527179727
+        },
+        {
+          "line": 9.5,
+          "over": true,
+          "probability": 0.5012039129127988
+        },
+        {
+          "line": 10.5,
+          "over": false,
+          "probability": 0.6232453185497983
+        }
+      ],
+      "bookingPredictions": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.595916823925298
+        },
+        {
+          "line": 4.5,
+          "over": false,
+          "probability": 0.5988901828007457
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.7607137254787864
+        }
+      ],
+      "automatic": true,
+      "savedAt": "2026-12-19T07:39:02.734Z",
       "status": "pending"
     },
     {
@@ -7208,7 +7280,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-12-19T04:57:49.737Z",
-      "status": "pending"
+      "status": "correct",
+      "outcomeCorrect": true,
+      "goalsCorrect": true,
+      "bttsCorrect": false,
+      "finalScore": "1-1",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-12-19T07:39:02.473Z",
+      "marketStatsAttemptedAt": "2026-12-19T07:39:02.474Z",
+      "actualCorners": null,
+      "actualBookings": 3,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": false,
+          "probability": 0.7624646231388584,
+          "correct": true
+        },
+        {
+          "line": 4.5,
+          "over": false,
+          "probability": 0.894219329320372,
+          "correct": true
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.9594926618425608,
+          "correct": true
+        }
+      ],
+      "marketGradedAt": "2026-12-19T07:39:02.643Z"
     },
     {
       "sourceId": "jpn.1:401877502",
@@ -7280,7 +7382,37 @@
       ],
       "automatic": true,
       "savedAt": "2026-12-18T01:25:59.843Z",
-      "status": "pending"
+      "status": "incorrect",
+      "outcomeCorrect": false,
+      "goalsCorrect": false,
+      "bttsCorrect": false,
+      "finalScore": "0-0",
+      "correctScoreCorrect": false,
+      "gradedAt": "2026-12-19T07:39:02.474Z",
+      "marketStatsAttemptedAt": "2026-12-19T07:39:02.643Z",
+      "actualCorners": null,
+      "actualBookings": 1,
+      "bookingResults": [
+        {
+          "line": 3.5,
+          "over": true,
+          "probability": 0.5746981035956168,
+          "correct": false
+        },
+        {
+          "line": 4.5,
+          "over": false,
+          "probability": 0.6206258716694987,
+          "correct": true
+        },
+        {
+          "line": 5.5,
+          "over": false,
+          "probability": 0.7785270247135487,
+          "correct": true
+        }
+      ],
+      "marketGradedAt": "2026-12-19T07:39:02.731Z"
     },
     {
       "sourceId": "aus.1:401892121",
@@ -66923,254 +67055,6 @@
         }
       ],
       "marketGradedAt": "2026-11-29T23:05:07.518Z"
-    },
-    {
-      "sourceId": "tur.1:401888236",
-      "provider": "espn",
-      "trackingKey": "Turkey|Super Lig|Samsunspor|Genclerbirligi|2026-11-28",
-      "eventId": "401888236",
-      "eventDate": "2026-11-28T13:00Z",
-      "slug": "tur.1",
-      "country": "Turkey",
-      "league": "Super Lig",
-      "home": "Samsunspor",
-      "away": "Genclerbirligi",
-      "homeId": "11429",
-      "awayId": "996",
-      "homeForm": "LWLLL",
-      "awayForm": "WLWLL",
-      "h2h": [
-        {
-          "id": "401888247",
-          "date": "2026-11-21T10:30Z",
-          "homeId": "996",
-          "awayId": "20070",
-          "home": "Genclerbirligi",
-          "away": "Gaziantep FK",
-          "homeGoals": 0,
-          "awayGoals": 0
-        },
-        {
-          "id": "401888251",
-          "date": "2026-11-08T18:00Z",
-          "homeId": "1895",
-          "awayId": "996",
-          "home": "Besiktas",
-          "away": "Genclerbirligi",
-          "homeGoals": 0,
-          "awayGoals": 0
-        },
-        {
-          "id": "401888260",
-          "date": "2026-11-02T17:00Z",
-          "homeId": "996",
-          "awayId": "9078",
-          "home": "Genclerbirligi",
-          "away": "Alanyaspor",
-          "homeGoals": 0,
-          "awayGoals": 0
-        },
-        {
-          "id": "401888266",
-          "date": "2026-10-25T13:00Z",
-          "homeId": "7648",
-          "awayId": "996",
-          "home": "Konyaspor",
-          "away": "Genclerbirligi",
-          "homeGoals": 0,
-          "awayGoals": 0
-        },
-        {
-          "id": "401888274",
-          "date": "2026-10-17T13:00Z",
-          "homeId": "996",
-          "awayId": "432",
-          "home": "Genclerbirligi",
-          "away": "Galatasaray",
-          "homeGoals": 0,
-          "awayGoals": 0
-        }
-      ],
-      "recentLeagueMatches": {
-        "home": [
-          {
-            "date": "2026-11-21T13:00Z",
-            "goalsScored": 0,
-            "goalsConceded": 0,
-            "shots": 18,
-            "shotsOnTarget": 7,
-            "corners": null,
-            "yellowCards": 1
-          },
-          {
-            "date": "2026-11-07T13:00Z",
-            "goalsScored": 0,
-            "goalsConceded": 0,
-            "shots": 6,
-            "shotsOnTarget": 3,
-            "corners": null,
-            "yellowCards": 3
-          },
-          {
-            "date": "2026-11-01T13:00Z",
-            "goalsScored": 0,
-            "goalsConceded": 0,
-            "shots": 9,
-            "shotsOnTarget": 4,
-            "corners": null,
-            "yellowCards": 2
-          },
-          {
-            "date": "2026-10-24T16:00Z",
-            "goalsScored": 0,
-            "goalsConceded": 0,
-            "shots": 10,
-            "shotsOnTarget": 3,
-            "corners": null,
-            "yellowCards": 3
-          },
-          {
-            "date": "2026-10-18T10:30Z",
-            "goalsScored": 0,
-            "goalsConceded": 0,
-            "shots": 12,
-            "shotsOnTarget": 4,
-            "corners": null,
-            "yellowCards": 2
-          }
-        ],
-        "away": [
-          {
-            "date": "2026-11-21T10:30Z",
-            "goalsScored": 0,
-            "goalsConceded": 0,
-            "shots": 7,
-            "shotsOnTarget": 2,
-            "corners": null,
-            "yellowCards": 1
-          },
-          {
-            "date": "2026-11-08T18:00Z",
-            "goalsScored": 0,
-            "goalsConceded": 0,
-            "shots": 3,
-            "shotsOnTarget": 1,
-            "corners": null,
-            "yellowCards": 1
-          },
-          {
-            "date": "2026-11-02T17:00Z",
-            "goalsScored": 0,
-            "goalsConceded": 0,
-            "shots": 12,
-            "shotsOnTarget": 7,
-            "corners": null,
-            "yellowCards": 1
-          },
-          {
-            "date": "2026-10-25T13:00Z",
-            "goalsScored": 0,
-            "goalsConceded": 0,
-            "shots": 7,
-            "shotsOnTarget": 2,
-            "corners": null,
-            "yellowCards": 3
-          },
-          {
-            "date": "2026-10-17T13:00Z",
-            "goalsScored": 0,
-            "goalsConceded": 0,
-            "shots": 19,
-            "shotsOnTarget": 6,
-            "corners": null,
-            "yellowCards": 0
-          }
-        ]
-      },
-      "matchState": "pre",
-      "homeScore": 0,
-      "awayScore": 0,
-      "pick": "D",
-      "pickProbability": 0.4667007001281716,
-      "confidence": 64,
-      "goalsOver25": false,
-      "goalsProbability": 0.0914474000578469,
-      "bttsYes": false,
-      "bttsProbability": 0.17504824317587603,
-      "correctScore": "0-0",
-      "correctScoreProbability": 0.3555255293410709,
-      "expectedHomeGoals": 0.5961021419017254,
-      "expectedAwayGoals": 0.4627940391914674,
-      "expectedGoals": 1.0588961810931927,
-      "expectedCorners": 2.717060814484047,
-      "expectedBookings": 3.479102460716783,
-      "cornerPredictions": [
-        {
-          "line": 8.5,
-          "over": false,
-          "probability": 0.9980047023231341
-        },
-        {
-          "line": 9.5,
-          "over": false,
-          "probability": 0.9994740571376269
-        },
-        {
-          "line": 10.5,
-          "over": false,
-          "probability": 0.9998732897765301
-        }
-      ],
-      "bookingPredictions": [
-        {
-          "line": 3.5,
-          "over": false,
-          "probability": 0.5411487101963975
-        },
-        {
-          "line": 4.5,
-          "over": false,
-          "probability": 0.729384687782786
-        },
-        {
-          "line": 5.5,
-          "over": false,
-          "probability": 0.8603631383460326
-        }
-      ],
-      "automatic": true,
-      "savedAt": "2026-11-28T01:54:20.615Z",
-      "status": "incorrect",
-      "outcomeCorrect": false,
-      "goalsCorrect": false,
-      "bttsCorrect": false,
-      "finalScore": "3-1",
-      "correctScoreCorrect": false,
-      "gradedAt": "2026-11-28T18:51:44.367Z",
-      "marketStatsAttemptedAt": "2026-11-29T23:05:07.518Z",
-      "actualCorners": null,
-      "actualBookings": 7,
-      "bookingResults": [
-        {
-          "line": 3.5,
-          "over": false,
-          "probability": 0.5411487101963975,
-          "correct": false
-        },
-        {
-          "line": 4.5,
-          "over": false,
-          "probability": 0.729384687782786,
-          "correct": false
-        },
-        {
-          "line": 5.5,
-          "over": false,
-          "probability": 0.8603631383460326,
-          "correct": false
-        }
-      ],
-      "marketGradedAt": "2026-11-29T23:05:07.599Z"
     }
   ]
 }
